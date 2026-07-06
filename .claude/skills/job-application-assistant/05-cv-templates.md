@@ -39,18 +39,18 @@ Expected output: `Output written on main_<company>.pdf (2 pages, ...)`. Any page
     linkcolor=blue,
     filecolor=magenta,
     urlcolor=blue,
-    pdftitle={[YOUR_NAME] - CV},
+    pdftitle={Ahmed El-Shamy - CV},
     pdfpagemode=FullScreen,
 }
 \usepackage[scale=0.77]{geometry}
 \usepackage{import}
 
 % Personal data
-\name{[FIRST_NAME]}{[LAST_NAME]}
-\address{[YOUR_ADDRESS]}{}{}
-\phone[mobile]{[YOUR_PHONE]}
-\email{[YOUR_EMAIL]}
-\extrainfo{\href{[YOUR_LINKEDIN_URL]}{LinkedIn}, \href{[YOUR_GITHUB_URL]}{GitHub}}
+\name{Ahmed}{El-Shamy}
+\address{New Cairo, Egypt}{}{}
+\phone[mobile]{+20 100 029 3611}
+\email{ahmed@elsha.my}
+\extrainfo{\href{https://linkedin.com/in/realelshamy}{LinkedIn}, \href{https://github.com/realElShamy}{GitHub}}
 
 \begin{document}
 \makecvtitle
@@ -105,12 +105,16 @@ Write 5-7 lines that function as an "elevator pitch": a concise, compelling intr
 
 **Create 2-3 profile statement templates for your main role types:**
 
-<!-- SETUP: These are populated based on your background -->
-**For [YOUR_PRIMARY_ROLE_TYPE] roles:**
-> [YOUR_PROFILE_STATEMENT_TEMPLATE_1]
+Ahmed applies across two tracks — fintech AI/fraud **product management** (main job) and **AI-in-finance education / training / consulting**. Pick and tailor the matching statement per posting; swap in the specific company, product, and keywords from the job ad.
 
-**For [YOUR_SECONDARY_ROLE_TYPE] roles:**
-> [YOUR_PROFILE_STATEMENT_TEMPLATE_2]
+**For AI & Fraud/Risk Product Management roles (fintech / payments):**
+> Fintech and AI product leader directing a USD 49M+ risk and fraud product portfolio across Africa at Network International, with more than a decade of experience building AI-powered fraud, payments, and decisioning products at Mastercard, Network International, and CIB. Promoted three times in twelve months; cut fraud decision time 35% with a self-built analytics model and led the pan-African launch of Fraud Management as a Service with FICO. Combines deep payments/RegTech domain knowledge with end-to-end product ownership — strategy, roadmap, GTM, pricing, and P&L.
+
+**For AI-in-Finance Education, Training & Curriculum roles:**
+> AI-in-finance educator and Dean of AI Education who turns generative AI, FP&A, and XP&A into practical, decision-grade programmes for finance teams. Authored four certification tracks (C-AIDAP, C-CFO, CIFPA, C-CSO) and a 40-hour "Practical GenAI in FP&A" flagship; taught 200+ professionals across 12+ institutions and 180+ national DEPI students, bilingually in Arabic and English. Bridges frontline Mastercard and Network International fraud/payments practice with classroom and certification design.
+
+**For AI-in-Finance / FP&A Consulting & Advisory roles:**
+> Practitioner-consultant pairing deep fraud, payments, and FP&A experience with hands-on generative-AI delivery. Advises through expert networks (Knowledge Ridge) and direct engagements — automated finance and operations and upskilled 66 staff including the CFO at Abdullatif Jameel, and supported AI & data-analytics work for UNICEF Egypt. DBA candidate researching practical GenAI for advanced financial and business analytics.
 
 ### Core Competencies / Skills Section (Best Practice)
 Reorder and emphasize based on the role. Use bold category labels.

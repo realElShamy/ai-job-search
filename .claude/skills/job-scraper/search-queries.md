@@ -1,70 +1,82 @@
 # Search Queries for Job Scraper
 
-<!-- SETUP: Customize these queries based on your skills, target roles, and location -->
+<!-- Configured for Ahmed El-Shamy: two tracks (fintech AI/fraud product + AI-in-finance education/ -->
+<!-- training/consulting), across Cairo, GCC (KSA/UAE), remote/global, and wider MENA. -->
+<!-- Re-run `/setup --section search` to adjust as priorities change. -->
 
 ## Search Sites
 
-Primary (Danish job market):
-- **jobindex.dk** - largest Danish job board
-- **linkedin.com/jobs** - LinkedIn job listings (filter: Denmark / your city)
-- **karriere.dk** - IDA's job board (engineering/science roles)
-- **jobfinder.dk** - another major Danish job board
-- **akademikernes.dk** - academic union job board
+> **Note:** the four built-in CLI tools in `.agents/skills/` (Jobindex, Jobnet, Jobbank, Jobdanmark)
+> are **Denmark-specific and not used** for Ahmed's market. The active tool is **`linkedin-search`**
+> (country-agnostic, takes an explicit `-l` location flag). Recommended next step: run `/add-portal`
+> to scaffold a CLI skill for **Wuzzuf** and/or **Bayt**.
 
-Secondary (company career pages via Google):
-- Direct Google searches with `site:` filters for known target companies
+Primary (Ahmed's market):
+- **linkedin.com/jobs** - use the `linkedin-search` CLI with `-l` per target location (works globally)
+- **wuzzuf.net** - largest Egyptian job board (add via `/add-portal`)
+- **bayt.com** - major Gulf/MENA job board
+- **naukrigulf.com** / **gulftalent.com** - GCC roles
+- Company career pages (Mastercard, Visa, Network International, Fintech scale-ups, banks) via Google `site:` searches
+
+Secondary:
+- **Wellfound / LinkedIn** for remote-first fintech and AI roles
+- Training/education marketplaces and university career pages for the education track
 
 ## Query Categories
 
-Queries are grouped by priority. Each query should be combined with your location terms (e.g. "Copenhagen", "Sjælland", "Hovedstaden") where the site supports it.
+Queries are grouped by priority. Combine each with a location term below (or pass it to `linkedin-search -l`).
+Ahmed's locations: `"Cairo, Egypt"`, `"Riyadh, Saudi Arabia"`, `"Dubai, United Arab Emirates"`, `"Remote"`, `"United Arab Emirates"`, `"Saudi Arabia"`, `"Egypt"`, `"Middle East"`.
 
-### Priority 1: [YOUR_PRIMARY_ROLE_TYPE]
+### Priority 1: AI & Fraud/Risk Product Management (fintech / payments) — main job
 
-These match your strongest and most desired career direction.
-
-```
-site:jobindex.dk "[YOUR_PRIMARY_JOB_TITLE]" [YOUR_CITY]
-site:jobindex.dk "[YOUR_KEY_SKILL]" [YOUR_CITY]
-site:linkedin.com/jobs "[YOUR_PRIMARY_JOB_TITLE]" [YOUR_COUNTRY]
-```
-
-### Priority 2: [YOUR_DOMAIN_EXPERTISE]
-
-These match your domain expertise.
+Strongest, most-desired direction.
 
 ```
-site:jobindex.dk [YOUR_DOMAIN_KEYWORD_1] [YOUR_CITY] OR [YOUR_REGION]
-site:jobindex.dk [YOUR_DOMAIN_KEYWORD_2] [YOUR_COUNTRY]
-site:linkedin.com/jobs [YOUR_DOMAIN_KEYWORD_1] [YOUR_CITY] [YOUR_COUNTRY]
+site:linkedin.com/jobs "fraud product manager" (Egypt OR "United Arab Emirates" OR "Saudi Arabia" OR Remote)
+site:linkedin.com/jobs "senior product manager" (payments OR fraud OR risk) (UAE OR KSA OR Egypt OR Remote)
+site:linkedin.com/jobs ("product manager" OR "product lead") "decisioning" OR "risk" fintech
+site:linkedin.com/jobs "AI product manager" (fintech OR payments OR banking)
+site:wuzzuf.net "product manager" (fraud OR payments OR risk OR fintech)
+site:bayt.com "product manager" (payments OR fraud OR RegTech)
 ```
 
-### Priority 3: [YOUR_ADJACENT_ROLE_TYPE]
-
-Adjacent roles you could pivot into.
+### Priority 2: AI in Finance / FP&A / GenAI — domain expertise
 
 ```
-site:jobindex.dk "[YOUR_ADJACENT_TITLE_1]" [YOUR_KEY_SKILL] [YOUR_CITY]
-site:jobindex.dk "[YOUR_ADJACENT_TITLE_2]" [YOUR_KEY_SKILL] [YOUR_CITY]
+site:linkedin.com/jobs ("AI in finance" OR "GenAI" OR "generative AI") (FP&A OR finance) (Remote OR UAE OR KSA OR Egypt)
+site:linkedin.com/jobs ("FP&A" OR "financial planning and analysis") (AI OR analytics) (Egypt OR GCC OR Remote)
+site:linkedin.com/jobs "head of FP&A" OR "strategic finance" (AI OR transformation)
+site:linkedin.com/jobs "AI transformation" finance (bank OR fintech OR consulting)
+site:bayt.com ("FP&A" OR "strategic finance") (AI OR analytics)
 ```
 
-### Priority 4: Broader Technical / Consulting
-
-Wider net for general technical roles.
+### Priority 3: AI Education, Training & Curriculum (the second track)
 
 ```
-site:jobindex.dk [YOUR_KEY_SKILL] developer [YOUR_CITY]
-site:linkedin.com/jobs "[YOUR_KEY_SKILL] developer" [YOUR_CITY]
-site:jobindex.dk "technical consultant" [YOUR_DOMAIN] [YOUR_CITY]
+site:linkedin.com/jobs ("AI trainer" OR "AI instructor" OR "dean of AI" OR "head of curriculum") (finance OR data)
+site:linkedin.com/jobs ("corporate trainer" OR "learning and development" OR "L&D") (AI OR "generative AI" OR data)
+site:linkedin.com/jobs ("instructional design" OR "curriculum") (AI OR "data analytics" OR finance)
+site:linkedin.com/jobs "faculty" OR "lecturer" ("artificial intelligence" OR "data analytics") (Egypt OR GCC OR Remote)
+site:wuzzuf.net (trainer OR instructor OR "learning and development") (AI OR data OR finance)
+```
+
+### Priority 4: Consulting, Advisory & Expert Networks (wider net)
+
+```
+site:linkedin.com/jobs ("AI consultant" OR "fraud consultant" OR "risk advisory") (fintech OR payments OR banking)
+site:linkedin.com/jobs ("management consultant" OR "solutions consultant") (AI OR fintech OR RegTech)
+site:linkedin.com/jobs ("expert network" OR "advisor") (AI OR fraud OR "financial services") Remote
+site:bayt.com (consultant OR advisory) (AI OR fraud OR RegTech OR FP&A)
 ```
 
 ## Location Filter
 
-When evaluating results, verify the job location is within reasonable commute distance from your home. Define acceptable areas:
-- [YOUR_CITY] and surrounding areas
-- [ACCEPTABLE_AREA_1]
-- [ACCEPTABLE_AREA_2]
-- [BORDERLINE_AREA] (borderline - ~X min by transit)
-- [TOO_FAR_AREA] (too far)
+Ahmed's target geography is broad. Rank results by tier:
+- **Ideal:** Remote / global; Cairo (on-site or hybrid)
+- **Acceptable (relocation/travel OK):** Riyadh & wider Saudi Arabia; Dubai/Abu Dhabi & wider UAE
+- **Acceptable with note:** wider MENA (Jordan, Qatar, Kuwait, Bahrain, Oman) - confirm travel/relocation terms
+- **Flag for discussion:** on-site roles outside Cairo/GCC with no remote option
+- **Too far:** on-site-only roles far outside MENA/GCC with no remote and no relocation support
 
 ## Date Filter
 
@@ -73,4 +85,6 @@ Only include jobs posted within the last 14 days, or with an application deadlin
 ## Adapting Queries
 
 If the user specifies a focus area, select queries from the matching category and also generate 2-3 custom queries for that focus. For example:
-- "/scrape [focus_area]" -> relevant category queries + custom focus-specific queries
+- "/scrape product" -> Priority 1 queries + custom fintech-product queries
+- "/scrape training" -> Priority 3 queries + custom AI-education queries
+- "/scrape remote" -> all categories filtered to `-l "Remote"`

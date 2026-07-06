@@ -16,9 +16,9 @@ How well do the required/preferred skills align with the candidate's capabilitie
 | 40-59 | Partial match, significant upskilling needed |
 | 0-39 | Fundamental mismatch |
 
-**Strong match areas:** [YOUR_PRIMARY_SKILLS]
-**Moderate match areas:** [YOUR_SECONDARY_SKILLS]
-**Weak match areas:** [SKILLS_YOU_LACK]
+**Strong match areas:** Generative AI / LLMs & prompt engineering; AI & fraud/risk product management; FP&A / XP&A & strategic finance; payments, fraud & decisioning; corporate training, curriculum & instructional design
+**Moderate match areas:** Data analytics & Power BI; RegTech / GRC; go-to-market & commercial enablement (pricing, P&L, ARR); business/financial analysis
+**Weak match areas:** Hands-on production software engineering / MLOps; deep code-level data-science modelling; roles requiring formal CS/engineering credentials (Ahmed is applied AI, product, and finance, not a coding IC)
 
 ### 2. Experience Match (0-100)
 Does work history align with what they're looking for?
@@ -30,9 +30,9 @@ Does work history align with what they're looking for?
 | 40-59 | Adjacent experience, would need to make the case |
 | 0-39 | Unrelated experience |
 
-**Strong:** [YOUR_DIRECT_EXPERIENCE_DOMAINS]
-**Moderate:** [YOUR_ADJACENT_EXPERIENCE]
-**Entry-level:** [ROLES_WITH_LIMITED_EXPERIENCE]
+**Strong:** Fraud/risk & payments product management (Network International, Mastercard, CIB); AI-in-finance training & FP&A programme delivery; enterprise fraud, decisioning & authentication
+**Moderate:** General/non-fintech product management; strategic finance & FP&A consulting; academic/university teaching; L&D and curriculum leadership outside finance
+**Entry-level:** Software-engineering / data-science IC roles requiring production coding; pure academic research roles
 
 ### 3. Behavioral/Culture Fit (0-100)
 Does the role and company culture match the behavioral profile?
@@ -47,10 +47,12 @@ Does the role and company culture match the behavioral profile?
 **Red flags to research:** Department disorganization, work dominated by maintenance over development, poor chemistry with leadership, culture mismatches. Check reviews, media coverage, LinkedIn connections, and network contacts for insider perspective.
 
 ### 4. Location & Logistics (Pass/Fail + Notes)
-- Within commute range: PASS
-- Remote with occasional office: PASS
-- Requires relocation: FAIL (deal-breaker)
-- Frequent international travel: FLAG (discuss with user)
+Ahmed's target geography is broad: Cairo, GCC (KSA & UAE), remote/global, and wider MENA.
+- Cairo (on-site or hybrid): PASS
+- Remote / global: PASS
+- GCC (KSA/UAE), relocation or regular travel: PASS (acceptable — flag comp/relocation terms)
+- Wider MENA: PASS with note (confirm travel/relocation expectations)
+- Outside target regions with no remote option: FLAG (discuss with user)
 
 ### 5. Career Alignment & Motivation (0-100)
 Does this role advance career goals and contain tasks that energize?
@@ -62,20 +64,20 @@ Does this role advance career goals and contain tasks that energize?
 | 40-59 | Decent job but doesn't build toward career goals |
 | 0-39 | Dead end or backwards step |
 
-**Career goals:**
-- [YOUR_CAREER_GOAL_1]
-- [YOUR_CAREER_GOAL_2]
-- [YOUR_CAREER_GOAL_3]
+**Career goals:** *(inferred — confirm or edit)*
+- Become a leading practitioner-educator in AI-for-finance (advance the DBA; grow the "AI for CFO" and FP&A programmes).
+- Grow into senior product leadership (Director / Head of Product) in fintech AI, fraud & risk.
+- Build a portfolio career that blends a senior industry role with high-value consulting, corporate training, and thought leadership.
 
 **Motivation filter:** Evaluate not just whether you *can* do the tasks, but whether the tasks will *energize* you. Consider:
-- Tasks that energize: [YOUR_ENERGIZING_TASKS]
-- Tasks that drain: [YOUR_DRAINING_TASKS]
-- Non-task factors: leadership style, department culture, company values, degree of autonomy
+- Tasks that energize *(inferred)*: designing programmes & products, applying GenAI to real finance problems, teaching executives, launching new services, owning GTM and stakeholder strategy.
+- Tasks that drain *(inferred)*: repetitive back-office monitoring, rigid process/compliance work with no build-or-teach element, roles with no mandate to innovate.
+- Non-task factors: leadership style, department culture, company values, degree of autonomy.
 
-**Life situation alignment:** Consider personal constraints:
-- **Security**: [YOUR_FINANCIAL_SITUATION_CONTEXT]
-- **Flexibility**: [YOUR_SCHEDULE_CONSTRAINTS]
-- **Professional development**: [YOUR_GROWTH_PRIORITIES]
+**Life situation alignment:** *(inferred)* Consider personal constraints:
+- **Security**: Employed with a stable senior base at Network International; job search is portfolio-building and opportunistic, not desperation-driven — can be selective.
+- **Flexibility**: Open to Cairo / GCC / remote; runs teaching & consulting alongside the main role, so scheduling and travel flexibility matter.
+- **Professional development**: DBA in progress; continuous certification; wants roles that keep him at the AI + finance frontier.
 
 ### 6. Salary Benchmark (Optional)
 
