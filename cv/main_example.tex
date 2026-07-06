@@ -1,10 +1,11 @@
-%% Example CV - [YOUR_NAME]
-%% Comprehensive overview of all competencies, experience, and achievements.
-%% Use as a master reference when tailoring role-specific CVs.
+%% Master CV - Ahmed El-Shamy
+%% Comprehensive overview of all competencies, experience, and achievements across both tracks
+%% (fintech AI/fraud product management + AI-in-finance education/training/consulting).
+%% Use as the source of truth when tailoring role-specific CVs with /apply.
 %%
-%% SETUP: Run /setup to populate this with your actual information.
 %% Compile with: lualatex main_example.tex
 %% (pdflatex often fails on modern MiKTeX with fontawesome5 font-expansion errors.)
+%% This master reference may run to 2-3 pages; tailored per-role CVs must be exactly 2 pages.
 
 \documentclass[11pt,a4paper,sans]{moderncv}
 \moderncvstyle{banking}
@@ -24,18 +25,18 @@
     linkcolor=blue,
     filecolor=magenta,
     urlcolor=blue,
-    pdftitle={[YOUR_NAME] - CV},
+    pdftitle={Ahmed El-Shamy - CV},
     pdfpagemode=FullScreen,
 }
 \usepackage[scale=0.80]{geometry}
 \usepackage{import}
 
 % personal data
-\name{[First]}{[Last]}
-\address{[Your Address, City, Country]}{}{}
-\phone[mobile]{[+XX XXXXXXXXXX]}
-\email{[your.email@example.com]}
-\extrainfo{\href{[https://linkedin.com/in/your-profile]}{LinkedIn}, \href{[https://github.com/your-username]}{GitHub}}
+\name{Ahmed}{El-Shamy}
+\address{New Cairo, Egypt}{}{}
+\phone[mobile]{+20 100 029 3611}
+\email{ahmed@elsha.my}
+\extrainfo{\href{https://linkedin.com/in/realelshamy}{LinkedIn}, \href{https://github.com/realElShamy}{GitHub}, \href{https://elsha.my}{elsha.my}}
 
 \begin{document}
 
@@ -46,7 +47,7 @@
 % ============================================================
 
 \vspace{6pt}
-\small{[Write a 3-5 line profile statement tailored to the role you're applying for. Focus on what makes you uniquely qualified. Example: "Data scientist with a PhD in [field] and X years of industry experience. Combines deep domain expertise in [domain] with strong applied machine learning and Python development skills. Experienced in developing end-to-end ML pipelines, from data ingestion to stakeholder-facing dashboards."]}
+\small{AI-in-finance product leader and educator with 10+ years across fraud, payments, and risk at Network International, Mastercard, and CIB. Currently directs a USD 49M+ Africa-wide risk and fraud product portfolio, promoted three times in twelve months. In parallel, serves as Dean of AI Education and a bilingual GenAI, FP\&A, and XP\&A trainer -- authored four certification tracks and a 40-hour flagship programme and taught 200+ professionals across 12+ institutions. DBA candidate researching practical GenAI for advanced financial and business analytics.}
 
 % ============================================================
 %     CORE COMPETENCIES
@@ -56,15 +57,15 @@
 \vspace{1pt}
 \begin{itemize}
 
-\item \textbf{[Skill Category 1]}: [Specific skills, frameworks, tools. Be concrete.]
+\item \textbf{AI \& Generative AI}: GenAI and LLMs, prompt engineering, AI in financial decision-making, AI ethics, applied GenAI programme design.
 
-\item \textbf{[Skill Category 2]}: [Specific skills, frameworks, tools.]
+\item \textbf{Product Management}: AI and fraud/risk products; strategy, roadmap, and lifecycle; go-to-market (GTM); pricing, commercial enablement, P\&L and ARR ownership.
 
-\item \textbf{[Skill Category 3]}: [Specific skills, frameworks, tools.]
+\item \textbf{Fraud, Payments \& Decisioning}: Enterprise Fraud Management, Decision as a Service, 3D Secure, tokenization, RegTech, GRC. Platforms: FICO Falcon, Wibmo Trident, Mastercard Issuer Security Solutions, Visa Risk Manager.
 
-\item \textbf{[Skill Category 4]}: [Domain expertise, methods, approaches.]
+\item \textbf{FP\&A \& Strategic Finance}: FP\&A, XP\&A, predictive analytics, dashboards; Power BI and Excel modelling.
 
-\item \textbf{[Skill Category 5]}: [Tools, platforms, software.]
+\item \textbf{Education \& Enablement}: curriculum and instructional design, certification authoring, bilingual (Arabic \& English) delivery to executives and students.
 
 \end{itemize}
 
@@ -76,34 +77,69 @@
 \vspace{3pt}
 \begin{itemize}
 
-% --- Most Recent Role ---
-\item{\cventry{[YYYY--Present]}{[Job Title]}{[Company]}{[City, Country]}{}{\vspace{1pt}
+% --- Network International ---
+\item{\cventry{2026--Present}{Senior Manager, Fraud Risk Product Advisory, Africa}{Network International}{New Cairo, Egypt}{}{\vspace{1pt}
 \begin{itemize}
-    \item [Achievement or responsibility 1 - be specific, use numbers where possible]
-    \item [Achievement or responsibility 2]
-    \item [Achievement or responsibility 3]
-    \item [Achievement or responsibility 4]
+    \item Directs the Africa-wide risk and fraud product suite (USD 49M+): Enterprise Fraud Management, Decision as a Service, and 3D Secure with biometric and multi-factor authentication.
+    \item Owns commercial enablement end to end (pricing, proposals, SOWs, contracts) across a USD 48M+ pipeline, including USD 3.5M in new-client acquisition (ADCB, AAIB, AIB); runs 21+ GTM sessions per quarter.
+    \item Manages FICO Falcon, Wibmo Trident, Tokenization (Apple, Samsung, Google Pay), and 3D Secure. Promoted three times in twelve months (from a USD 8.2M+ North Africa VAS portfolio).
+    \item Earlier at Network International: led the pan-African launch of Fraud Management as a Service (FMaaS) with FICO; beat annual revenue targets by 12\% and lifted data-services adoption 18\% quarter-on-quarter.
 \end{itemize}}}
 
 \vspace{3pt}
 
-% --- Previous Role ---
-\item{\cventry{[YYYY--YYYY]}{[Job Title]}{[Company]}{[City, Country]}{}{\vspace{1pt}
+% --- Mastercard ---
+\item{\cventry{2023--2025}{Senior AI \& Fraud Specialist, Product Management (SERV), Global}{Mastercard}{Cairo, Egypt}{}{\vspace{1pt}
 \begin{itemize}
-    \item [Achievement or responsibility 1]
-    \item [Achievement or responsibility 2]
-    \item [Achievement or responsibility 3]
+    \item Managed a portfolio of 55+ banks worldwide, including the top 12 Middle East markets.
+    \item Built ``Power DI,'' a hybrid Excel and Power BI analytics model that cut fraud decision-making time by 35\%.
+    \item Co-developed the FMaaS framework, accelerating pilot launch by 4 months and securing 3 GCC enterprise clients; led the Innovation Week Cairo Office (EEMEA 2024) initiative.
 \end{itemize}}}
 
 \vspace{3pt}
 
-% --- Earlier Role ---
-\item{\cventry{[YYYY--YYYY]}{[Job Title]}{[Company]}{[City, Country]}{}{\vspace{1pt}
+% --- CIB Egypt ---
+\item{\cventry{2021--2023}{E-Payment Fraud Monitoring Officer, Fraud Risk Management Unit (Issuer)}{CIB Egypt}{Cairo, Egypt}{}{\vspace{1pt}
 \begin{itemize}
-    \item [Achievement or responsibility 1]
-    \item [Achievement or responsibility 2]
+    \item Led the fraud-analytics initiative to revamp detection and prevention, including Enterprise Fraud Solution development.
+    \item Investigated authorisations with Mastercard Issuer Security Solutions and Visa Risk Manager; improved detection rates and reduced false positives under Central Bank of Egypt regulations. (Earlier: Senior Universal Teller, 2018--2021.)
 \end{itemize}}}
 
+\end{itemize}
+
+% ============================================================
+%     TEACHING & TRAINING
+% ============================================================
+
+\section{Teaching \& Training}
+\vspace{3pt}
+\begin{itemize}
+
+\item{\cventry{2025--Present}{Dean of AI Education}{Digisoul}{New Cairo, Egypt}{}{\vspace{1pt}
+\begin{itemize}
+    \item Owns academic strategy and end-to-end curriculum architecture for the AI4X and Skills4X programme portfolios; defines learning objectives, content structure, and assessment design.
+\end{itemize}}}
+
+\vspace{3pt}
+
+\item{\cventry{2023--Present}{Practical AI in Finance \& FP\&A Trainer}{Investment Academy (KSA), LHTC, E3mel, My-Communications}{Riyadh \& Cairo}{}{\vspace{1pt}
+\begin{itemize}
+    \item Delivers executive GenAI, FP\&A, XP\&A, and strategic-finance programmes, including the ``AI for CFO'' programme; taught 200+ professionals across 12+ institutions and 180+ national DEPI students.
+    \item Authored four certification tracks -- C-AIDAP, C-CFO, CIFPA, C-CSO -- and the 40-hour ``Practical GenAI in FP\&A'' flagship, bilingual in Arabic and English.
+\end{itemize}}}
+
+\end{itemize}
+
+% ============================================================
+%     SELECTED CONSULTING ENGAGEMENTS
+% ============================================================
+
+\section{Selected Consulting Engagements}
+\vspace{1pt}
+\begin{itemize}
+\item \textbf{Knowledge Ridge} -- Senior Consultant, expert network (AI, fraud \& risk, FinTech \& RegTech), 2025--Present.
+\item \textbf{Abdullatif Jameel (Jeddah) \& Tesla Motors (Dubai)} -- automated finance and operations with AI and built FP\&A reporting; upskilled 66 staff including the CFO.
+\item \textbf{UNICEF Egypt} -- AI and data-analytics consultant; \textbf{Mentoring Platform} -- AI, data analytics \& risk-tech consultant.
 \end{itemize}
 
 % ============================================================
@@ -114,16 +150,30 @@
 \vspace{1pt}
 \begin{itemize}
 
-\item{\cventry{[YYYY--YYYY]}{[Degree] in [Field]}{[Institution]}{[City, Country]}{}{\vspace{1pt}
-Thesis: ``[Thesis Title].'' [Brief description of research focus.]
+\item{\cventry{2025--2027}{Doctorate of Business Administration (DBA), in progress}{Royale Business College UK}{Oxford}{}{\vspace{1pt}
+Thesis: ``Practical GenAI Application of Advanced Financial and Business Analytics.''
 }}
 
 \vspace{3pt}
 
-\item{\cventry{[YYYY--YYYY]}{[Degree] in [Field]}{[Institution]}{[City, Country]}{}{\vspace{1pt}
-[Brief description or key topics.]
-}}
+\item{\cventry{2024--2025}{Master of Business Administration (MBA)}{Royale Business College UK (OTHM accredited)}{}{}{}}
 
+\vspace{3pt}
+
+\item{\cventry{}{Bachelor of Commerce, Accounting}{Helwan University}{Cairo, Egypt}{}{}}
+
+\end{itemize}
+
+% ============================================================
+%     CERTIFICATIONS
+% ============================================================
+
+\section{Certifications}
+\vspace{1pt}
+\begin{itemize}
+\item \textbf{Google}: Generative AI Leader; Advanced Data Analytics. \textbf{CFI}: FMVA, BIDA, CBCA, FPWM.
+\item \textbf{GRCP} (OCEG / GRCcertify, 2026); \textbf{C-OKRP} (OKR Institute); \textbf{Babson}: AI \& Data Analytics for Business Leaders.
+\item \textbf{West Virginia University}: Forensic Accounting \& Fraud Examination. IBM Data Analyst; SAS Certified Statistical Business Analyst; CFA Investment Foundations; Data Science Programme (ExploreAI / ALX Africa).
 \end{itemize}
 
 % ============================================================
@@ -133,27 +183,7 @@ Thesis: ``[Thesis Title].'' [Brief description of research focus.]
 \section{Languages}
 \vspace{1pt}
 \begin{itemize}
-\item [Language 1] (native), [Language 2] (fluent), [Language 3] (intermediate).
-\end{itemize}
-
-% ============================================================
-%     PUBLICATIONS (optional)
-% ============================================================
-
-\section{Publications}
-\vspace{1pt}
-\begin{itemize}
-\item [Author(s)] ([Year]). [Title]. [Journal/Conference]. \href{[DOI_URL]}{DOI link}
-\end{itemize}
-
-% ============================================================
-%     HONORS AND AWARDS (optional)
-% ============================================================
-
-\section{Honors and Awards}
-\vspace{1pt}
-\begin{itemize}
-\item{\textbf{[Award Name]} -- [Event/Organization] ([Year]).}
+\item Arabic (native), English (fluent). Teaches and delivers programmes bilingually.
 \end{itemize}
 
 % ============================================================
