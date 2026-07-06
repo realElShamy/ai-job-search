@@ -74,7 +74,7 @@ Does this role advance career goals and contain tasks that energize?
 - Tasks that drain *(inferred)*: repetitive back-office monitoring, rigid process/compliance work with no build-or-teach element, roles with no mandate to innovate.
 - Non-task factors: leadership style, department culture, company values, degree of autonomy.
 
-**Life situation alignment:** Consider personal constraints:
+**Life situation alignment:** *(inferred)* Consider personal constraints:
 - **Security**: Employed with a stable senior base at Network International; job search is portfolio-building and opportunistic, not desperation-driven — can be selective.
 - **Flexibility**: Open to Cairo / GCC / remote; runs teaching & consulting alongside the main role, so scheduling and travel flexibility matter.
 - **Professional development**: DBA in progress; continuous certification; wants roles that keep him at the AI + finance frontier.
